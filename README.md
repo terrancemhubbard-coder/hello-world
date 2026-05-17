@@ -8,7 +8,7 @@ A simple Node.js greeting script.
 node index.js
 ```
 
-## Instalation
+## Installation
 
 ```bash
 npm install
